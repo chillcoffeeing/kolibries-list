@@ -13,17 +13,17 @@ Namecheap puede manejar el DNS de dos formas, y los registros se cargan en lugar
 | **Namecheap BasicDNS** (o PremiumDNS) | Namecheap → Manage → **Advanced DNS** (caso A) |
 | **Namecheap Web Hosting DNS** (`dns1.namecheaphosting.com`, …) | el **cPanel** del hosting → **Zone Editor** (caso B) |
 
-`bysensei.com` está en el caso B: su DNS y su correo siguen en el hosting de Namecheap aunque la web
-ya está en el VPS. **No canceles ese hosting** sin mover antes el DNS y el correo.
+`bysensei.com` está en el caso A (BasicDNS, `dns1/dns2.registrar-servers.com`): sus registros se
+cargan en **Advanced DNS**. Su correo entra por el reenvío de correo de Namecheap (MX `eforward*`).
 
 ## Paso 0 · El subdominio de la web (kolibries.bysensei.com)
 
-En el cPanel del hosting de bysensei.com → **Zone Editor** → `bysensei.com` → **Manage** →
-**Add Record**:
+Namecheap → Domain List → `bysensei.com` → **Manage** → **Advanced DNS** → **Add New Record**
+(hecho el 2026-12-17):
 
-| Tipo | Nombre | Valor | TTL |
+| Tipo | Host | Value | TTL |
 |---|---|---|---|
-| A | `kolibries` (cPanel lo completa como `kolibries.bysensei.com.`) | `89.117.150.199` | 300 |
+| A Record | `kolibries` | `89.117.150.199` | Automatic |
 
 Comprobar (PowerShell): `Resolve-DnsName kolibries.bysensei.com -Server 8.8.8.8` → debe dar
 `89.117.150.199`. Con eso ya se puede pedir el certificado (`tls.sh sensei kolibries`).
