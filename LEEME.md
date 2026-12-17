@@ -108,7 +108,7 @@ workflow (deploy o rollback).
    sudo bash ~/kolibries-vps/tls.sh sensei kolibries --apply --email <correo>
    sudo bash ~/kolibries-vps/provision.sh --apply sensei     # ahora con HTTPS
    ```
-3. **Repo en GitHub:** crear `kolibries-fundadores` y subir este proyecto.
+3. **Repo en GitHub:** `chillcoffeeing/kolibries-list` (ya creado y subido).
 4. **Clon en el VPS, como `sensei`** (si el repo es privado, igual que `sensei-studio`: con una
    deploy key de solo lectura):
    ```bash
