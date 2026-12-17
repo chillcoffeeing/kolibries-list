@@ -1,0 +1,9 @@
+node_modules
+build
+.svelte-kit
+.git
+.github
+_original
+deploy/vps/.env
+.env
+.env.*

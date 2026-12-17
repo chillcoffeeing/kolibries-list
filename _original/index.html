@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<!-- Kolibries · Lista de espera de Reinventados Lab · v3: voz v7 (tres hermanas, desde lo vivido), una sección de máquinas -->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de espera · Reinventados Lab</title>
+<meta name="claude:search" content="Página de lista de fundadores de una comunidad online con acompañamiento y clases, donde la IA es la herramienta, contada por tres hermanas que se reinventaron. Tiene beneficios de fundador, botones que abren un formulario emergente de nombre y correo, para quién es, la historia, qué se aprende, una sección con mockups animados de tres máquinas (editor de reels, redes en automático, kit de marca) y más de quince máquinas, los beneficios de estar en la lista, preguntas y cierre. Estilo moderno azul, tinta y lima.">
+<meta name="description" content="Reinventados Lab by Kolibries abre muy pronto. Cursos cortos, máquinas de IA listas para usar y comunidad. Únete a la lista de fundadores y entra primero.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&family=Gochi+Hand&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script>
+  document.documentElement.classList.add('js');
+  document.addEventListener('error', function (e) { var i = e.target; if (i && i.tagName === 'IMG') i.classList.add('img-off'); }, true);
+</script>
+<style>
+/* VOZ: Kolibries v7. Tres hermanas que lo vivieron, en "nosotras", cercanas, desde el proceso y no desde el éxito.
+   IDEA: Reinventados es la comunidad y el proceso; la IA es la herramienta. Pertenecer como fundador.
+   IMAGEN: la tarjeta del formulario arriba; abajo, una vitrina con las tres máquinas funcionando.
+   COLOR Y LETRA: los de la landing de Reinventados Lab (azul #2B44FF, tinta, hueso, lima; Google Sans Flex + Instrument Serif itálica).
+   ESTRUCTURA: deseo + formulario → para quién → nuestra historia → qué aprendes → las máquinas → qué incluye → preguntas → cierre. */
+:root{
+  --azul:#5943ff; --azul-claro:#9d8fff; --tinta:#17132b; --tinta2:#221d3d; --hueso:#e7e8ea; --beige:#ffffff;
+  --hielo:#ecebff; --lima:#c6f74f; --neon:#D4F53C; --salmon:#fe9c83; --gris:#575a63; --gris2:#a3a6ae; --linea:#d2d4d8;
+  --r-lg:24px; --r-xl:28px; --r-sm:8px; --sombra:0 18px 50px -20px rgba(23,19,43,.22); --ease:cubic-bezier(.22,.8,.24,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Outfit","Google Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--hueso);color:var(--tinta);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+.img-off{visibility:hidden}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}section[id]{scroll-margin-top:96px}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,88px);line-height:1.02}h2{font-size:clamp(32px,5vw,60px);line-height:1.05}h3{font-size:clamp(20px,2vw,24px);line-height:1.2;letter-spacing:-.015em}
+.it{font-family:"Gochi Hand","Patrick Hand",cursive;font-style:normal;font-weight:400;letter-spacing:0;color:var(--azul);font-size:1.04em;line-height:1}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris);margin-bottom:18px}
+.lead{color:var(--gris);font-size:clamp(17px,1.5vw,19px);max-width:580px}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;min-height:54px;padding:8px 8px 8px 22px;border-radius:var(--r-sm);font-weight:500;font-size:16px;transition:background .3s}
+.btn .arr{width:34px;height:34px;border-radius:6px;display:grid;place-items:center;flex:none}.btn .arr svg{width:15px;height:15px;transition:transform .35s var(--ease)}.btn:hover .arr svg{transform:translate(2px,-2px)}
+.btn-azul{background:var(--azul);color:#fff}.btn-azul .arr{background:#fff;color:var(--azul)}.btn-azul:hover{background:#4733e6}
+.btn-tinta{background:var(--tinta);color:#fff}.btn-tinta .arr{background:#fff;color:var(--tinta)}.btn-tinta:hover{background:#2c2650}
+.btn-lima{background:var(--neon);color:var(--tinta)}.btn-lima .arr{background:var(--tinta);color:#fff}.btn-lima:hover{background:#c6e82c}
+.tag-lima{display:inline-block;background:var(--lima);color:var(--tinta);font-size:12px;font-weight:600;letter-spacing:.1em;padding:5px 10px;border-radius:6px}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}.js .rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+.sec{padding:84px 0}@media(min-width:960px){.sec{padding:128px 0}.wrap{padding:0 32px}}
+.sec-head{margin-bottom:44px;max-width:820px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* CTA saltones */
+.btn-pop{position:relative;display:inline-flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:8px 8px 8px 24px;border-radius:12px;background:var(--neon);color:var(--tinta);font-weight:700;font-size:17px;letter-spacing:-.01em;box-shadow:0 6px 0 #9fbd1d,0 18px 34px -14px rgba(212,245,60,.75);overflow:hidden;cursor:pointer;animation:jump 3.2s var(--ease) infinite;transition:transform .2s,box-shadow .2s}
+.btn-pop .arr{width:38px;height:38px;border-radius:9px;display:grid;place-items:center;background:var(--tinta);color:var(--neon);flex:none}
+.btn-pop .arr svg{width:16px;height:16px;transition:transform .35s var(--ease)}
+.btn-pop::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite}
+.btn-pop:hover{transform:translateY(-3px) scale(1.03);animation-play-state:paused}
+.btn-pop:hover .arr svg{transform:translate(2px,-2px) scale(1.1)}
+.btn-pop:active{transform:translateY(4px);box-shadow:0 2px 0 #9fbd1d,0 8px 16px -10px rgba(212,245,60,.7)}
+.btn-pop.big{width:100%;min-height:64px;font-size:19px;text-align:left}
+@media(max-width:520px){.btn-pop.big{font-size:17px;padding-left:18px}}
+.btn-pop.sm{min-height:46px;font-size:15px;padding-left:18px;box-shadow:0 4px 0 #9fbd1d}
+.btn-pop.sm .arr{width:32px;height:32px}
+.btn-pop[disabled]{opacity:.6;cursor:wait;animation:none}
+@keyframes jump{0%,62%,100%{transform:translateY(0) scale(1)}68%{transform:translateY(-7px) scale(1.04,.97)}74%{transform:translateY(0) scale(.98,1.03)}80%{transform:translateY(-3px)}86%{transform:translateY(0)}}
+@keyframes shine{0%,55%{left:-60%}75%,100%{left:130%}}
+.js .rv.btn-pop{transition:opacity .9s var(--ease)}
+.f-h{font-size:clamp(24px,2.4vw,28px);line-height:1.15;margin:18px 0 14px}
+.perks{list-style:none;display:grid;gap:10px;margin-bottom:22px}
+.perks li{display:flex;gap:10px;align-items:center;font-size:16px}
+.perks i{width:24px;height:24px;border-radius:50%;background:var(--hielo);color:var(--azul);display:grid;place-items:center;flex:none}
+.perks svg{width:12px;height:12px}
+.mq-cta{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:40px}
+.mq-cta .btn-pop{width:auto;min-width:min(100%,360px)}
+/* Botón flotante */
+.fab{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));z-index:60;width:min(calc(100vw - 32px),380px);transform:translate(-50%,160%);opacity:0;transition:transform .5s var(--ease),opacity .4s;pointer-events:none}
+.fab.show{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+.fab .btn-pop{width:100%;min-height:60px;font-size:17px;box-shadow:0 5px 0 #9fbd1d,0 18px 40px -10px rgba(23,19,43,.55)}
+body.lock .fab{opacity:0;pointer-events:none}
+/* Formulario (popup y cierre) */
+.fcard{background:#fff;color:var(--tinta);border-radius:22px;padding:24px;width:100%;max-width:440px;box-shadow:0 30px 70px -25px rgba(0,0,0,.55)}
+.tag-lima+.f-date{font-size:14px;color:var(--gris)}
+.field{display:block;margin-bottom:14px;border:0;text-align:left}
+.field>span{display:block;font-size:14px;font-weight:500;margin-bottom:6px;color:var(--tinta)}
+.field input{display:block;width:100%;min-height:52px;padding:12px 16px;border:1px solid var(--linea);border-radius:10px;background:var(--hueso);color:var(--tinta);font-size:16px;transition:border-color .25s,background .25s}
+.field input::placeholder{color:var(--gris2)}
+.field input:focus{outline:none;border-color:var(--azul);background:#fff;box-shadow:0 0 0 3px rgba(89,67,255,.15)}
+.field input[aria-invalid=true]{border-color:#C8261C}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.f-err{color:#C8261C;font-size:14px;margin-top:10px;text-align:left}
+.f-err:empty{display:none}
+.f-foot{font-size:13px;color:var(--gris);margin-top:12px;text-align:center}
+.ok .tick{width:64px;height:64px;border-radius:18px;background:var(--lima);display:grid;place-items:center;margin:4px auto 18px}.ok .tick svg{width:30px;height:30px}
+.ok h3{font-size:26px;color:var(--tinta)}.ok p{color:var(--gris);margin:10px 0 18px}.ok a.ig{color:var(--azul);border-bottom:1px solid currentColor;font-weight:500}
+/* Formulario */
+.wl .f-demo{display:none;font-size:12px;color:var(--gris);text-align:center;margin-top:6px}.demo .wl .f-demo{display:block}
+.wl .ok{display:none;text-align:center;padding:10px 0 4px}.wl.done .ok{display:block}.wl.done form{display:none}
+.wl .btn-pop{margin-top:8px}
+.final .fcard.end{margin:34px auto 0;text-align:left;width:100%;max-width:460px}
+.fcard.end .count{margin-top:0}
+.final .fcard p{color:var(--gris);margin:12px 0 0;max-width:none;font-size:13px}.final .fcard .f-err{color:#C8261C;font-size:14px}.final .fcard .ok p{font-size:16px;margin:10px 0 18px}.final .fcard .ok h3{color:var(--tinta)}
+/* Popup */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.m-back{position:absolute;inset:0;background:rgba(23,19,43,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:fade .3s}
+.m-card{position:relative;background:#fff;color:var(--tinta);border-radius:24px;padding:28px 24px 24px;width:100%;max-width:440px;max-height:calc(100svh - 32px);overflow:auto;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);animation:popin .45s var(--ease)}
+.m-card h3{font-size:clamp(26px,3vw,32px);line-height:1.1;margin:16px 0 8px}
+.m-sub{color:var(--gris);margin-bottom:18px}
+.m-x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;background:var(--beige);display:grid;place-items:center}
+.m-x svg{width:16px;height:16px}
+@keyframes fade{from{opacity:0}}
+@keyframes popin{from{opacity:0;transform:translateY(24px) scale(.96)}}
+body.lock{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.btn-pop,.btn-pop::after{animation:none!important}}
+</style>
+</head>
+<body>
+
+<main>
+<!-- ===== 1 · Hero a pantalla completa ===== -->
+<style>
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:22px;letter-spacing:-.03em}
+.logo-mark{width:26px;height:26px;border-radius:50%;background:var(--azul);position:relative;flex:none}
+.logo-mark::after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--lima);right:-2px;top:-2px}
+.logo-img{display:none;height:34px;width:auto}.has-logo .logo-img{display:block}.has-logo .logo-mark,.has-logo .logo-txt{display:none}
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:96px 20px 72px;overflow:hidden;background:var(--azul)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.5) 0 1px,transparent 1px 44px),repeating-linear-gradient(60deg,rgba(255,255,255,.5) 0 1px,transparent 1px 44px),repeating-linear-gradient(-60deg,rgba(255,255,255,.5) 0 1px,transparent 1px 44px);opacity:.09}
+.hero>*{position:relative}
+.rl{display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:34px;color:#fff}
+.rl-logo{width:clamp(170px,24vw,300px);height:auto;display:block}
+.rl-by{font-size:13px;letter-spacing:.3em;color:rgba(255,255,255,.6)}
+.hero .tag-lima{margin-bottom:28px}
+.hero h1{font-size:clamp(40px,6.4vw,88px);line-height:.98;max-width:1100px}
+.hero h1 .it{color:var(--lima);display:block}
+.hero .sub{font-size:clamp(18px,1.8vw,22px);color:rgba(255,255,255,.85);margin:28px 0 36px}
+.hero .btn-pop.big{width:auto;min-width:min(100%,380px)}
+.hero .micro{margin-top:18px;font-size:14px;color:rgba(255,255,255,.62)}
+.scroll-hint{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:1.5px solid rgba(255,255,255,.35);border-radius:14px}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:wheel 1.8s infinite}
+@keyframes wheel{0%{opacity:0;top:6px}30%{opacity:1}100%{opacity:0;top:22px}}
+</style>
+<section class="hero" id="inicio">
+  <div class="rl rv">
+    <svg class="rl-logo" role="img" aria-label="Reinventados Lab" viewBox="0 0 921 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 62.5499V46.6499H39.45C44.45 46.6499 48.3 45.3999 51 42.8999C53.8 40.2999 55.2 36.7499 55.2 32.2499C55.2 28.1499 53.8 24.7499 51 22.0499C48.3 19.2499 44.45 17.8499 39.45 17.8499H15V1.1999H41.25C48.05 1.1999 54 2.5499 59.1 5.24989C64.2999 7.8499 68.2999 11.4499 71.1 16.0499C74 20.6499 75.45 25.9499 75.45 31.9499C75.45 38.1499 74 43.5499 71.1 48.1499C68.2999 52.6499 64.2999 56.1999 59.1 58.7999C53.9 61.2999 47.85 62.5499 40.95 62.5499H15ZM-4.86374e-05 106.65V1.1999H20.4V106.65H-4.86374e-05ZM57.6 106.65L22.8 61.0499L41.55 55.1999L82.35 106.65H57.6ZM124.396 108.15C116.796 108.15 110.046 106.55 104.146 103.35C98.2457 100.05 93.5457 95.5499 90.0457 89.8499C86.6457 84.1499 84.9457 77.6499 84.9457 70.3499C84.9457 63.1499 86.5957 56.7499 89.8957 51.1499C93.2957 45.4499 97.8957 40.9499 103.696 37.6499C109.496 34.2499 115.946 32.5499 123.046 32.5499C130.046 32.5499 136.196 34.1499 141.496 37.3499C146.896 40.4499 151.096 44.7499 154.096 50.2499C157.196 55.6499 158.746 61.7999 158.746 68.6999C158.746 69.9999 158.646 71.3499 158.446 72.7499C158.346 74.0499 158.096 75.5499 157.696 77.2499L96.7957 77.3999V62.6999L148.546 62.5499L140.596 68.6999C140.396 64.3999 139.596 60.7999 138.196 57.8999C136.896 54.9999 134.946 52.7999 132.346 51.2999C129.846 49.6999 126.746 48.8999 123.046 48.8999C119.146 48.8999 115.746 49.7999 112.846 51.5999C109.946 53.2999 107.696 55.7499 106.096 58.9499C104.596 62.0499 103.846 65.7499 103.846 70.0499C103.846 74.4499 104.646 78.2999 106.246 81.5999C107.946 84.7999 110.346 87.2999 113.446 89.0999C116.546 90.7999 120.146 91.6499 124.246 91.6499C127.946 91.6499 131.296 91.0499 134.296 89.8499C137.296 88.5499 139.896 86.6499 142.096 84.1499L153.646 95.6999C150.146 99.7999 145.846 102.9 140.746 105C135.746 107.1 130.296 108.15 124.396 108.15ZM170.898 106.65V34.1999H190.698V106.65H170.898ZM180.798 22.4999C177.598 22.4999 174.948 21.4499 172.848 19.3499C170.748 17.1499 169.698 14.4499 169.698 11.2499C169.698 8.14989 170.748 5.4999 172.848 3.2999C174.948 1.0999 177.598 -0.000102997 180.798 -0.000102997C184.098 -0.000102997 186.748 1.0999 188.748 3.2999C190.848 5.4999 191.898 8.14989 191.898 11.2499C191.898 14.4499 190.848 17.1499 188.748 19.3499C186.748 21.4499 184.098 22.4999 180.798 22.4999ZM256.855 106.65V65.0999C256.855 60.7999 255.505 57.2999 252.805 54.5999C250.105 51.8999 246.605 50.5499 242.305 50.5499C239.505 50.5499 237.005 51.1499 234.805 52.3499C232.605 53.5499 230.855 55.2499 229.555 57.4499C228.355 59.6499 227.755 62.1999 227.755 65.0999L220.105 61.1999C220.105 55.4999 221.305 50.5499 223.705 46.3499C226.205 42.0499 229.605 38.6999 233.905 36.2999C238.305 33.8999 243.255 32.6999 248.755 32.6999C254.055 32.6999 258.805 34.0499 263.005 36.7499C267.205 39.3499 270.505 42.7999 272.905 47.0999C275.305 51.2999 276.505 55.8499 276.505 60.7499V106.65H256.855ZM208.105 106.65V34.1999H227.755V106.65H208.105ZM315.884 106.65L283.934 34.1999H305.534L328.484 93.8999H317.834L340.934 34.1999H361.784L329.984 106.65H315.884ZM403.448 108.15C395.848 108.15 389.098 106.55 383.198 103.35C377.298 100.05 372.598 95.5499 369.098 89.8499C365.698 84.1499 363.998 77.6499 363.998 70.3499C363.998 63.1499 365.648 56.7499 368.948 51.1499C372.348 45.4499 376.948 40.9499 382.748 37.6499C388.548 34.2499 394.998 32.5499 402.098 32.5499C409.098 32.5499 415.248 34.1499 420.548 37.3499C425.948 40.4499 430.148 44.7499 433.148 50.2499C436.248 55.6499 437.798 61.7999 437.798 68.6999C437.798 69.9999 437.698 71.3499 437.498 72.7499C437.398 74.0499 437.148 75.5499 436.748 77.2499L375.848 77.3999V62.6999L427.598 62.5499L419.648 68.6999C419.448 64.3999 418.648 60.7999 417.248 57.8999C415.948 54.9999 413.998 52.7999 411.398 51.2999C408.898 49.6999 405.798 48.8999 402.098 48.8999C398.198 48.8999 394.798 49.7999 391.898 51.5999C388.998 53.2999 386.748 55.7499 385.148 58.9499C383.648 62.0499 382.898 65.7499 382.898 70.0499C382.898 74.4499 383.698 78.2999 385.298 81.5999C386.998 84.7999 389.398 87.2999 392.498 89.0999C395.598 90.7999 399.198 91.6499 403.298 91.6499C406.998 91.6499 410.348 91.0499 413.348 89.8499C416.348 88.5499 418.948 86.6499 421.148 84.1499L432.698 95.6999C429.198 99.7999 424.898 102.9 419.798 105C414.798 107.1 409.348 108.15 403.448 108.15ZM498.701 106.65V65.0999C498.701 60.7999 497.351 57.2999 494.651 54.5999C491.951 51.8999 488.451 50.5499 484.151 50.5499C481.351 50.5499 478.851 51.1499 476.651 52.3499C474.451 53.5499 472.701 55.2499 471.401 57.4499C470.201 59.6499 469.601 62.1999 469.601 65.0999L461.951 61.1999C461.951 55.4999 463.151 50.5499 465.551 46.3499C468.051 42.0499 471.451 38.6999 475.751 36.2999C480.151 33.8999 485.101 32.6999 490.601 32.6999C495.901 32.6999 500.651 34.0499 504.851 36.7499C509.051 39.3499 512.351 42.7999 514.751 47.0999C517.151 51.2999 518.351 55.8499 518.351 60.7499V106.65H498.701ZM449.951 106.65V34.1999H469.601V106.65H449.951ZM543.95 106.65V4.0499H563.6V106.65H543.95ZM527 51.4499V34.1999H580.55V51.4499H527ZM620.143 108.15C613.543 108.15 607.593 106.5 602.293 103.2C596.993 99.8999 592.843 95.3999 589.843 89.6999C586.843 83.9999 585.343 77.5999 585.343 70.4999C585.343 63.2999 586.843 56.8499 589.843 51.1499C592.843 45.4499 596.993 40.9499 602.293 37.6499C607.593 34.3499 613.543 32.6999 620.143 32.6999C625.343 32.6999 629.993 33.7499 634.093 35.8499C638.193 37.9499 641.443 40.8999 643.843 44.6999C646.343 48.3999 647.693 52.5999 647.893 57.2999V83.3999C647.693 88.1999 646.343 92.4499 643.843 96.1499C641.443 99.8499 638.193 102.8 634.093 105C629.993 107.1 625.343 108.15 620.143 108.15ZM623.743 89.9999C629.243 89.9999 633.693 88.1999 637.093 84.5999C640.493 80.8999 642.193 76.1499 642.193 70.3499C642.193 66.5499 641.393 63.1999 639.793 60.2999C638.293 57.2999 636.143 54.9999 633.343 53.3999C630.643 51.6999 627.443 50.8499 623.743 50.8499C620.143 50.8499 616.943 51.6999 614.143 53.3999C611.443 54.9999 609.293 57.2999 607.693 60.2999C606.193 63.1999 605.443 66.5499 605.443 70.3499C605.443 74.2499 606.193 77.6999 607.693 80.6999C609.293 83.5999 611.443 85.8999 614.143 87.5999C616.943 89.1999 620.143 89.9999 623.743 89.9999ZM641.143 106.65V87.1499L644.293 69.4499L641.143 52.0499V34.1999H660.643V106.65H641.143ZM731.014 46.6851C731.233 46.7944 731.561 46.8491 731.999 46.8491C733.202 46.8491 733.803 46.0562 733.803 44.4702V18.9585C733.803 15.7319 734.514 13.4351 735.936 12.0679C737.413 10.7007 739.846 10.0171 743.237 10.0171C746.682 10.0171 749.116 10.728 750.538 12.1499C751.96 13.5718 752.671 16.0054 752.671 19.4507C752.671 20.7632 752.589 22.7046 752.425 25.2749C752.26 27.7905 752.069 30.6616 751.85 33.8882C751.686 37.1147 751.522 40.5874 751.358 44.3062C751.194 47.9702 751.112 51.6069 751.112 55.2163C751.112 60.7944 751.495 65.6069 752.26 69.6538C753.026 73.7007 754.12 77.064 755.542 79.7437C756.964 82.3687 758.659 84.3374 760.628 85.6499C762.596 86.9077 764.811 87.5366 767.272 87.5366C768.639 87.5366 769.87 87.3726 770.964 87.0444C772.112 86.6616 773.452 86.4702 774.983 86.4702C776.077 86.4702 776.979 87.0444 777.69 88.1929C778.456 89.2866 778.839 90.6265 778.839 92.2124C778.839 93.6343 778.401 94.9741 777.526 96.2319C776.706 97.4897 775.557 98.5835 774.081 99.5132C772.659 100.443 770.991 101.181 769.077 101.728C767.163 102.22 765.167 102.466 763.089 102.466C758.604 102.466 754.503 101.099 750.784 98.3647C747.065 95.5757 744.276 91.3374 742.417 85.6499C742.253 84.7749 741.979 84.3374 741.596 84.3374C741.159 84.3374 740.803 84.7749 740.53 85.6499C739.053 89.6421 737.112 93.2515 734.706 96.478C732.354 99.6499 729.593 102.384 726.421 104.681C723.303 106.923 719.858 108.646 716.085 109.849C712.366 111.052 708.428 111.654 704.272 111.654C699.897 111.654 695.878 110.916 692.214 109.439C688.604 108.017 685.487 106.021 682.862 103.451C680.237 100.826 678.186 97.7632 676.71 94.2632C675.233 90.7085 674.495 86.8804 674.495 82.7788C674.495 77.5288 675.589 72.5796 677.776 67.9312C679.964 63.2827 682.917 59.2358 686.635 55.7905C690.409 52.2905 694.784 49.5288 699.76 47.5054C704.737 45.4819 710.042 44.4702 715.675 44.4702C717.971 44.4702 720.405 44.6616 722.975 45.0444C725.546 45.3726 728.225 45.9194 731.014 46.6851ZM707.471 96.8882C710.589 96.8882 713.35 96.2046 715.757 94.8374C718.218 93.4702 720.378 91.7476 722.237 89.6694C724.151 87.5366 725.764 85.2124 727.077 82.6968C728.389 80.1265 729.456 77.6382 730.276 75.2319C731.096 72.8257 731.698 70.6655 732.081 68.7515C732.464 66.8374 732.655 65.4702 732.655 64.6499C732.655 64.0483 732.491 63.5288 732.163 63.0913C731.835 62.5991 731.343 62.2163 730.686 61.9429C729.21 61.5601 727.678 61.2319 726.093 60.9585C724.507 60.6304 722.948 60.3569 721.417 60.1382C719.885 59.9194 718.409 59.7554 716.987 59.646C715.62 59.5366 714.362 59.4819 713.214 59.4819C709.932 59.4819 706.952 59.9741 704.272 60.9585C701.593 61.9429 699.296 63.3374 697.382 65.1421C695.522 66.9468 694.073 69.1069 693.034 71.6226C691.995 74.0835 691.475 76.7905 691.475 79.7437C691.475 82.3687 691.858 84.7476 692.624 86.8804C693.444 88.9585 694.538 90.7358 695.905 92.2124C697.327 93.689 699.022 94.8374 700.991 95.6577C702.96 96.478 705.12 96.8882 707.471 96.8882ZM775.639 79.4155C775.639 78.4858 775.749 77.4468 775.968 76.2983C776.186 75.1499 776.296 73.8921 776.296 72.5249C776.296 71.5952 775.885 70.8843 775.065 70.3921C774.3 69.8999 773.425 69.353 772.44 68.7515C771.456 68.1499 770.553 67.3843 769.733 66.4546C768.968 65.5249 768.585 64.1851 768.585 62.4351C768.585 61.1772 768.913 59.9194 769.569 58.6616C770.28 57.4038 771.292 56.2554 772.604 55.2163C775.831 52.8101 779.167 50.6499 782.612 48.7358C786.112 46.8218 789.585 45.2085 793.03 43.896C796.53 42.5835 799.975 41.5718 803.366 40.8608C806.757 40.1499 810.01 39.7944 813.128 39.7944C818.378 39.7944 823.3 40.7788 827.893 42.7476C832.542 44.6616 836.561 47.314 839.952 50.7046C843.397 54.0405 846.104 57.978 848.073 62.5171C850.096 67.0015 851.108 71.814 851.108 76.9546C851.108 81.9858 850.042 86.771 847.909 91.3101C845.831 95.7944 843.014 99.7319 839.46 103.123C835.905 106.513 831.721 109.193 826.909 111.162C822.151 113.185 817.12 114.197 811.815 114.197C806.62 114.197 801.807 113.322 797.378 111.572C792.948 109.822 789.12 107.416 785.893 104.353C782.667 101.236 780.151 97.5718 778.346 93.3608C776.542 89.0952 775.639 84.4468 775.639 79.4155ZM813.62 99.4312C815.917 99.4312 818.296 98.9663 820.757 98.0366C823.218 97.1069 825.46 95.7671 827.483 94.0171C829.561 92.2124 831.257 90.0249 832.569 87.4546C833.936 84.8843 834.62 81.9858 834.62 78.7593C834.62 75.478 834.018 72.4155 832.815 69.5718C831.612 66.728 829.944 64.2671 827.811 62.189C825.733 60.0562 823.245 58.3882 820.346 57.1851C817.503 55.9819 814.413 55.3804 811.077 55.3804C805.007 55.3804 800.358 56.9663 797.132 60.1382C793.905 63.2554 792.292 68.0679 792.292 74.5757C792.292 78.1304 792.811 81.439 793.85 84.5015C794.944 87.5093 796.448 90.1343 798.362 92.3765C800.276 94.564 802.518 96.2866 805.089 97.5444C807.714 98.8022 810.557 99.4312 813.62 99.4312ZM882.28 35.4468C885.944 35.4468 889.718 35.939 893.6 36.9233C897.483 37.853 901.038 39.0835 904.264 40.6147C907.491 42.0913 910.143 43.7593 912.221 45.6187C914.3 47.478 915.339 49.2827 915.339 51.0327C915.339 51.9077 914.956 52.8921 914.19 53.9858C913.425 55.0249 912.495 56.0366 911.401 57.021C910.307 57.9507 909.104 58.7437 907.792 59.3999C906.534 60.0015 905.413 60.3022 904.428 60.3022C903.116 60.3022 901.639 59.7554 899.999 58.6616C898.413 57.5679 896.635 56.3647 894.667 55.0522C892.753 53.6851 890.647 52.4546 888.35 51.3608C886.053 50.2671 883.565 49.7202 880.885 49.7202C879.135 49.7202 877.686 50.1577 876.538 51.0327C875.444 51.853 874.897 53.0288 874.897 54.5601C874.897 55.9272 875.553 57.3218 876.866 58.7437C878.178 60.1108 879.901 61.5327 882.034 63.0093C884.221 64.4858 886.682 66.0444 889.417 67.6851C892.151 69.3257 894.94 71.0757 897.784 72.9351C900.682 74.7944 903.499 76.8179 906.233 79.0054C908.968 81.1929 911.401 83.5718 913.534 86.1421C915.721 88.7124 917.471 91.5288 918.784 94.5913C920.096 97.5991 920.753 100.88 920.753 104.435C920.753 107.498 920.206 110.287 919.112 112.802C918.018 115.318 916.46 117.478 914.436 119.283C912.413 121.087 910.007 122.482 907.218 123.466C904.428 124.451 901.366 124.943 898.03 124.943C893.819 124.943 889.936 124.287 886.382 122.974C882.827 121.716 879.764 119.966 877.194 117.724C874.624 115.482 872.6 112.802 871.124 109.685C869.702 106.568 868.991 103.15 868.991 99.4312C868.991 94.6187 869.839 91.1187 871.534 88.9312C873.284 86.7437 876.018 85.6499 879.737 85.6499C882.034 85.6499 883.866 86.0874 885.233 86.9624C886.6 87.8374 887.284 88.9038 887.284 90.1616C887.284 90.8179 887.175 91.5015 886.956 92.2124C886.737 92.8687 886.491 93.5796 886.218 94.3452C885.999 95.0562 885.78 95.8218 885.561 96.6421C885.397 97.4624 885.315 98.2827 885.315 99.103C885.315 100.525 885.643 101.892 886.3 103.205C886.956 104.517 887.831 105.666 888.925 106.65C890.073 107.689 891.385 108.509 892.862 109.111C894.339 109.712 895.897 110.013 897.538 110.013C901.913 110.013 904.1 108.208 904.1 104.599C904.1 101.755 902.979 99.0757 900.737 96.5601C898.495 93.9897 895.678 91.5015 892.288 89.0952C888.897 86.6343 885.233 84.1733 881.296 81.7124C877.413 79.2515 873.776 76.6812 870.385 74.0015C866.995 71.3218 864.178 68.478 861.936 65.4702C859.694 62.4077 858.573 59.0991 858.573 55.5444C858.573 52.5913 859.175 49.8843 860.378 47.4233C861.635 44.9624 863.331 42.8569 865.464 41.1069C867.596 39.3022 870.085 37.9077 872.928 36.9233C875.827 35.939 878.944 35.4468 882.28 35.4468Z" fill="currentColor"/>
+</svg>
+    <span class="rl-by">BY KOLIBRIES</span>
+  </div>
+  <span class="tag-lima rv" style="--d:.05s">LISTA DE FUNDADORES</span>
+  <h1 class="rv" style="--d:.08s">Reinvéntate en comunidad. <span class="it">Con la IA de tu lado.</span></h1>
+  <p class="sub rv" style="--d:.16s">Clases cortas, acompañamiento real y máquinas de IA listas para usar.<br>Únete a la lista de fundadores y entra primero.</p>
+  <button type="button" class="btn-pop big js-open rv" style="--d:.24s"><span>¡Lo quiero! Guárdame un lugar</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></span></button>
+  <p class="micro rv" style="--d:.3s">Gratis · Solo tu nombre y tu correo</p>
+  <span class="scroll-hint" aria-hidden="true"></span>
+</section>
+
+<!-- ===== 2 · Dolores ===== -->
+<style>
+.pain{display:grid;gap:44px}
+.pain-list{list-style:none;border-top:1px solid var(--linea)}
+.pain-list li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--linea);font-size:clamp(19px,2vw,25px);line-height:1.35;letter-spacing:-.02em}
+.pain-list li span{color:var(--gris)}
+.pain-list .dot{width:12px;height:12px;border-radius:50%;background:var(--azul);transform:translateY(-2px)}
+@media(min-width:960px){.pain{grid-template-columns:4fr 7fr;gap:80px}}
+</style>
+<section class="sec" id="para-ti">
+  <div class="wrap pain">
+    <div>
+      <p class="eyebrow rv">Para quién es</p>
+      <h2 class="rv" style="--d:.1s">Si la IA te cambió el trabajo, <span class="it">esto es para ti</span>.</h2>
+    </div>
+    <ul class="pain-list">
+      <li class="rv"><i class="dot"></i><div>Los clientes ya no escriben como antes, <span>o ahora le piden a la IA lo que antes te pedían a ti.</span></div></li>
+      <li class="rv"><i class="dot"></i><div>Quieres generar ingresos online <span>y no sabes por dónde empezar.</span></div></li>
+      <li class="rv"><i class="dot"></i><div>Guardas tutoriales y prompts <span>y todavía no sabes qué herramienta usar.</span></div></li>
+      <li class="rv"><i class="dot"></i><div>No eres de tecnología <span>y sientes que esto no es para ti. Sí lo es: empiezas con lo que ya usas.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 3 · Qué vas a encontrar ===== -->
+<style>
+.ucm{display:grid;gap:16px}
+.uc{background:#fff;border-radius:var(--r-lg);padding:30px 26px;transition:transform .45s var(--ease)}
+.uc:hover{transform:translateY(-4px)}
+.uc .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:26px}
+.uc .ico{width:60px;height:60px;border-radius:16px;display:grid;place-items:center}
+.uc .ico svg{width:28px;height:28px}
+.uc .lbl{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--azul);background:var(--hielo);border-radius:999px;padding:5px 11px}
+.uc h3{font-size:clamp(26px,2.6vw,32px);margin-bottom:10px}
+.uc p{color:var(--gris)}
+.uc.main{background:var(--azul);color:#fff}
+.uc.main p{color:rgba(255,255,255,.85)}
+.uc.main .lbl{background:rgba(255,255,255,.16);color:#fff}
+@media(min-width:800px){.ucm{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="sec" id="que-es" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">Qué vas a encontrar</p>
+      <h2 class="rv" style="--d:.1s">Una comunidad, un proceso y la IA como <span class="it">tu herramienta</span>.</h2>
+    </div>
+    <div class="ucm">
+      <article class="uc main rv"><div class="top"><div class="ico" style="background:var(--lima);color:var(--tinta)"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="14" cy="20" r="8"/><circle cx="26" cy="20" r="8"/></svg></div><span class="lbl">El lugar</span></div><h3>La comunidad</h3><p>Personas que viven lo mismo que tú. Preguntas, compartes tus avances, celebras lo que logras y nosotras te acompañamos en cada paso.</p></article>
+      <article class="uc rv" style="--d:.1s"><div class="top"><div class="ico" style="background:var(--hielo);color:var(--azul)"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32c6 0 6-8 12-8s6-8 12-8"/><circle cx="6" cy="32" r="2.5"/><circle cx="34" cy="16" r="2.5"/><path d="M28 8l6 0 0 6"/></svg></div><span class="lbl">El camino</span></div><h3>El proceso</h3><p>Clases cortas de 2 a 5 minutos, una clase nueva cada semana y una ruta para aprender a usar, crear y convertirlo en ingresos.</p></article>
+      <article class="uc rv" style="--d:.2s"><div class="top"><div class="ico" style="background:var(--hueso)"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="5"/><path d="M20 5v5M20 30v5M5 20h5M30 20h5M9.4 9.4l3.5 3.5M27.1 27.1l3.5 3.5M9.4 30.6l3.5-3.5M27.1 12.9l3.5-3.5"/></svg></div><span class="lbl">La herramienta</span></div><h3>La IA</h3><p>Máquinas listas para usar que hacen el trabajo pesado, para que tu tiempo se vaya en crear. Sin saber de tecnología.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3 · Nuestra historia ===== -->
+<style>
+.hist{text-align:center;padding-top:0}
+.light{font-size:clamp(28px,4.4vw,56px);line-height:1.18;letter-spacing:-.03em;font-weight:500;max-width:1080px;margin:0 auto}
+.js .light .w{color:#bfc1c6;transition:color .4s}.js .light .w.on{color:var(--tinta)}.js .light .it .w.on{color:var(--azul)}
+.hist .lead{margin:32px auto 0}
+.sis{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
+.sis span{background:#fff;border:1px solid var(--linea);border-radius:999px;padding:8px 16px;font-size:15px}
+</style>
+<section class="sec hist" id="historia">
+  <div class="wrap">
+    <p class="eyebrow rv">A nosotras también nos pasó</p>
+    <h2 class="light" id="light">La IA se llevó el 80 % de nuestros clientes. O nos montábamos o nos dejaba el tren, y <span class="it">decidimos montarnos</span>.</h2>
+    <p class="lead rv">Aprendimos a trabajar con IA y armamos máquinas que hacen gran parte del trabajo. Todavía estamos en el proceso, y eso es lo que queremos compartir: te ayudamos a reinventarte con la IA mientras lo hacemos nosotras. Reinventados es ese camino, y lo recorremos contigo.</p>
+    <div class="sis rv"><span>Natalia</span><span>Jhoar</span><span>Mari</span><span>Tres hermanas, freelancers y emprendedoras</span></div>
+  </div>
+</section>
+
+<!-- ===== 5 · Las máquinas ===== -->
+<style>
+.mq-wrap{padding:0 12px}
+.mqs{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--azul) 0%,var(--tinta) 72%);color:#fff;border-radius:var(--r-xl)}
+.mqs::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.5) 0 1px,transparent 1px 44px),repeating-linear-gradient(60deg,rgba(255,255,255,.5) 0 1px,transparent 1px 44px),repeating-linear-gradient(-60deg,rgba(255,255,255,.5) 0 1px,transparent 1px 44px);opacity:.1;-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 60%,transparent 90%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 60%,transparent 90%)}
+.mqs>.wrap{position:relative}
+.mqs .eyebrow{color:rgba(255,255,255,.75)}.mqs h2 .it{color:var(--lima)}.mqs .lead{color:rgba(255,255,255,.88);margin-top:20px}
+.mq-grid{display:grid;gap:16px;margin-top:48px}
+.mq{background:#fff;color:var(--tinta);border:0;border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column}
+.stage{position:relative;height:340px;overflow:hidden}
+.mq-txt{padding:24px 24px 28px}
+.mq-n{font-size:13px;color:var(--azul);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.mq-txt h3{font-size:clamp(22px,2.2vw,27px);margin-bottom:10px}
+.mq-txt p{color:var(--gris);font-size:16px}
+.mq-txt .sell{display:inline-block;margin-top:16px;font-size:14px;color:var(--tinta);background:var(--lima);border-radius:999px;padding:5px 12px;font-weight:500}
+@media(min-width:960px){.mq-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Mockup 1: editor de reels */
+.st-reels{background:var(--tinta)}
+.phone{position:absolute;left:24px;top:18px;width:134px;aspect-ratio:9/16;border-radius:22px;border:5px solid #2e2850;overflow:hidden;background:radial-gradient(70% 45% at 50% 42%,#7a66ff 0%,#33287f 60%,#17132b 100%)}
+.phone .face{position:absolute;left:50%;top:30%;width:48%;aspect-ratio:1;border-radius:50%;transform:translateX(-50%);background:radial-gradient(circle at 40% 35%,#f2c7a8,#c98d6c)}
+.phone .body{position:absolute;left:50%;top:58%;width:86%;height:50%;border-radius:50% 50% 0 0;transform:translateX(-50%);background:linear-gradient(#ECEAE3,#cfccc2)}
+.phone .hook{position:absolute;left:7px;right:7px;top:10px;background:var(--azul);color:#fff;font-size:10px;font-weight:700;padding:5px 6px;border-radius:5px;line-height:1.2;text-align:center}
+.phone .cap{position:absolute;left:0;right:0;bottom:20%;text-align:center;font-weight:800;font-size:12px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.5);line-height:1.5}
+.phone .cap em{font-style:normal;background:var(--lima);color:var(--tinta);padding:1px 5px;border-radius:4px;text-shadow:none;display:inline-block;animation:pop 2.4s var(--ease) infinite}
+@keyframes pop{0%,100%{transform:scale(1)}12%{transform:scale(1.14)}24%{transform:scale(1)}}
+.phone .prog{position:absolute;left:8px;right:8px;bottom:8px;height:3px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden}
+.phone .prog::after,.export i::after{content:"";position:absolute;inset:0;transform-origin:left;animation:play 8s linear infinite}
+.phone .prog::after{background:#fff}
+@keyframes play{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.steps-card{position:absolute;right:16px;top:44px;width:min(205px,52%);background:#fff;color:var(--tinta);border-radius:16px;padding:14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);font-size:12px}
+.steps-card .t{display:flex;align-items:center;gap:7px;font-weight:600;margin-bottom:9px}
+.steps-card .t i{width:18px;height:18px;border-radius:6px;background:var(--lima)}
+.todo{list-style:none;display:grid;gap:6px}
+.todo li{display:flex;gap:7px;align-items:center;opacity:.25;animation:stepon 8s infinite;animation-delay:calc(var(--i)*.9s)}
+.todo li::before{content:"";width:14px;height:14px;border-radius:50%;flex:none;background:var(--azul) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/9px no-repeat}
+@keyframes stepon{0%,5%{opacity:.25}12%,92%{opacity:1}100%{opacity:.25}}
+.export{margin-top:10px;font-size:11px;color:var(--gris)}
+.export i{display:block;position:relative;height:5px;border-radius:5px;background:var(--hielo);overflow:hidden;margin-top:4px}
+.export i::after{background:var(--azul);animation-timing-function:var(--ease)}
+.tl{position:absolute;left:16px;right:16px;bottom:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:9px;display:grid;gap:5px}
+.tl .tr{display:flex;gap:3px;height:10px}.tl .tr b{border-radius:3px;flex:var(--f)}
+.tl .v b{background:#9d8fff}.tl .s b{background:var(--lima)}.tl .a b{background:rgba(255,255,255,.22)}
+.tl .head{position:absolute;top:5px;bottom:5px;width:2px;background:#fff;left:9px;animation:scrub 8s linear infinite}
+@keyframes scrub{from{left:9px}to{left:calc(100% - 11px)}}
+/* Mockup 2: redes en automático */
+.st-redes{background:var(--hielo);color:var(--tinta)}
+.cal{position:absolute;left:16px;right:16px;top:22px;background:#fff;border-radius:16px;box-shadow:var(--sombra);padding:12px}
+.cal-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+.cal-top b{font-size:15px;font-weight:600}
+.cal-top span{font-size:11px;background:#E3F7D6;color:#245c12;padding:3px 9px;border-radius:999px;display:inline-flex;align-items:center;gap:5px}
+.cal-top span::before{content:"";width:6px;height:6px;border-radius:50%;background:#3b9c1c;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.3}}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.day{background:var(--hueso);border-radius:6px;min-height:44px;padding:4px;display:flex;flex-direction:column;gap:2px}
+.day small{font-size:9px;color:var(--gris)}
+.post{font-size:8.5px;font-weight:600;border-radius:4px;padding:2px 3px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-r{background:var(--azul);color:#fff}.p-c{background:var(--lima);color:var(--tinta)}.p-h{background:var(--tinta);color:#fff}
+.post.new{animation:drop 6s var(--ease) infinite}
+@keyframes drop{0%,15%{opacity:0;transform:translateY(-8px)}25%,90%{opacity:1;transform:none}100%{opacity:0}}
+.dm{position:absolute;right:16px;bottom:16px;width:min(230px,72%);background:#fff;border-radius:16px;box-shadow:0 24px 50px -20px rgba(23,19,43,.45);padding:12px;font-size:12px;display:grid;gap:7px;animation:floaty 5s ease-in-out infinite}
+.dm .c{display:flex;gap:7px;align-items:center}.dm .c i{width:22px;height:22px;border-radius:50%;background:var(--salmon);flex:none}
+.dm .r{background:var(--hielo);border-radius:10px 10px 10px 3px;padding:7px 9px}
+.dm .auto{font-size:10px;color:var(--azul);font-weight:600;letter-spacing:.04em}
+@keyframes floaty{50%{transform:translateY(-6px)}}
+/* Mockup 3: kit de marca */
+.st-marca{background:var(--hueso);color:var(--tinta)}
+.board{position:absolute;inset:18px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto auto 1fr auto;gap:7px}
+.tile{background:#fff;border-radius:12px;padding:10px;box-shadow:0 10px 24px -16px rgba(23,19,43,.35)}
+.t-logo{grid-column:span 3;background:#3D2B1F;color:#F6E7D2;display:grid;place-items:center;text-align:center;min-height:86px}
+.t-logo b{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:32px;line-height:1}
+.t-logo small{display:block;font-size:8px;letter-spacing:.28em;margin-top:4px;opacity:.8}
+.t-type{grid-column:span 3;display:flex;flex-direction:column;justify-content:space-between}
+.t-type b{font-family:"Instrument Serif",Georgia,serif;font-size:44px;line-height:.9;font-weight:400}
+.t-type small{font-size:10px;color:var(--gris);line-height:1.3}
+.t-pal{grid-column:span 6;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:7px}
+.sw{border-radius:7px;height:34px;transform-origin:bottom;animation:rise 6s var(--ease) infinite;animation-delay:calc(var(--i)*.12s)}
+@keyframes rise{0%,8%{transform:scaleY(.2);opacity:0}18%,90%{transform:none;opacity:1}100%{opacity:0}}
+.t-post{grid-column:span 2;border-radius:10px;padding:8px;display:flex;flex-direction:column;justify-content:flex-end;font-size:10px;line-height:1.15;font-weight:600}
+.t-post em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:16px;display:block}
+.prompt{grid-column:span 6;display:flex;gap:8px;align-items:center;background:var(--tinta);color:#fff;border-radius:11px;padding:7px 7px 7px 11px;font-size:11px}
+.prompt span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.prompt span::after{content:"|";animation:blink 1s infinite;margin-left:2px}
+.prompt b{background:var(--lima);color:var(--tinta);border-radius:6px;padding:4px 8px;font-size:11px;font-weight:600;flex:none}
+/* +15 */
+.more{margin-top:16px;border-radius:var(--r-lg);border:1px dashed rgba(255,255,255,.22);padding:26px;display:grid;gap:22px;align-items:center}
+.more .big{font-size:clamp(64px,8vw,104px);line-height:.85;font-weight:600;letter-spacing:-.05em;color:var(--lima)}
+.more h3{margin-bottom:6px}.more p{color:rgba(255,255,255,.7);font-size:16px}
+.mlist{display:flex;flex-wrap:wrap;gap:8px}
+.mlist span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:6px 13px;font-size:14px}
+.ill{font-size:12px;color:var(--gris2);margin-top:14px}
+@media(min-width:960px){.more{grid-template-columns:auto minmax(0,320px) minmax(0,1fr);gap:36px;padding:32px}}
+</style>
+<div class="mq-wrap">
+<section class="sec mqs" id="maquinas">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">La herramienta</p>
+      <h2 class="rv" style="--d:.1s">Las máquinas hacen el trabajo pesado. <span class="it">Tú avanzas</span>.</h2>
+      <p class="lead rv" style="--d:.2s">No son un prompt que le pegas a Claude. Son máquinas pensadas para que tu tiempo se vaya en crear y no en aprender a usar la IA. Las usas para tu negocio o las vendes como servicio.</p>
+    </div>
+
+    <div class="mq-grid">
+      <article class="mq rv">
+        <div class="stage st-reels" aria-label="Ejemplo: la Máquina 360 editando un reel">
+          <div class="phone"><div class="face"></div><div class="body"></div><div class="hook">3 errores al vender por WhatsApp</div><div class="cap">esto lo editó<br><em>UNA MÁQUINA</em></div><div class="prog"></div></div>
+          <div class="steps-card">
+            <div class="t"><i></i>Máquina 360</div>
+            <ul class="todo">
+              <li style="--i:0">Transcribe el audio</li>
+              <li style="--i:1">Corta los silencios</li>
+              <li style="--i:2">Subtítulos con palabras clave</li>
+              <li style="--i:3">Gancho en pantalla</li>
+              <li style="--i:4">Zooms y música</li>
+            </ul>
+            <div class="export">Exportando reel 1080 × 1920<i></i></div>
+          </div>
+          <div class="tl" aria-hidden="true">
+            <div class="tr v"><b style="--f:3"></b><b style="--f:2"></b><b style="--f:4"></b><b style="--f:2"></b></div>
+            <div class="tr s"><b style="--f:1"></b><b style="--f:1"></b><b style="--f:1"></b><b style="--f:1"></b><b style="--f:1"></b><b style="--f:1"></b></div>
+            <div class="tr a"><b style="--f:1"></b></div>
+            <div class="head"></div>
+          </div>
+        </div>
+        <div class="mq-txt">
+          <p class="mq-n">Máquina 360</p>
+          <h3>Grabas y la máquina edita tu reel</h3>
+          <p>Subtítulos con tus palabras clave, cortes, gancho y música, con el estilo de tu marca. Se acabaron los videos guardados en la galería.</p>
+          <span class="sell">Véndela: packs de reels editados</span>
+        </div>
+      </article>
+
+      <article class="mq rv" style="--d:.1s">
+        <div class="stage st-redes" aria-label="Ejemplo: calendario de redes programado y respuesta automática">
+          <div class="cal">
+            <div class="cal-top"><b>Enero</b><span>Publicando solo</span></div>
+            <div class="days">
+              <div class="day"><small>5</small><div class="post p-r">Reel</div></div>
+              <div class="day"><small>6</small></div>
+              <div class="day"><small>7</small><div class="post p-c">Carrusel</div></div>
+              <div class="day"><small>8</small><div class="post p-r">Reel</div></div>
+              <div class="day"><small>9</small><div class="post p-h">Historias</div></div>
+              <div class="day"><small>10</small><div class="post p-r new">Reel</div></div>
+              <div class="day"><small>11</small></div>
+              <div class="day"><small>12</small><div class="post p-r">Reel</div></div>
+              <div class="day"><small>13</small></div>
+              <div class="day"><small>14</small><div class="post p-c new">Carrusel</div></div>
+              <div class="day"><small>15</small><div class="post p-h">Historias</div></div>
+              <div class="day"><small>16</small><div class="post p-r new">Reel</div></div>
+              <div class="day"><small>17</small></div>
+              <div class="day"><small>18</small></div>
+            </div>
+          </div>
+          <div class="dm">
+            <div class="c"><i></i><span><b>@ana.crea</b> comentó WEB</span></div>
+            <div class="r"><span class="auto">RESPUESTA AUTOMÁTICA</span><br>¡Hola, Ana! Te mandé el prompt por DM.</div>
+          </div>
+        </div>
+        <div class="mq-txt">
+          <p class="mq-n">Redes en automático</p>
+          <h3>Tus redes publican y responden solas</h3>
+          <p>Armas el calendario del mes, la máquina publica lo que tú apruebas y responde por DM a quien comenta tu palabra clave.</p>
+          <span class="sell">Véndela: manejo de redes para clientes</span>
+        </div>
+      </article>
+
+      <article class="mq rv" style="--d:.2s">
+        <div class="stage st-marca" aria-label="Ejemplo: kit de marca generado para una cafetería ficticia">
+          <div class="board">
+            <div class="tile t-logo"><div><b>Luna</b><small>CAFÉ DE ESPECIALIDAD</small></div></div>
+            <div class="tile t-type"><b>Aa</b><small>Instrument Serif<br>Outfit</small></div>
+            <div class="tile t-pal">
+              <div class="sw" style="--i:0;background:#3D2B1F"></div><div class="sw" style="--i:1;background:#C8754A"></div><div class="sw" style="--i:2;background:#F6E7D2"></div><div class="sw" style="--i:3;background:#9CAF88"></div><div class="sw" style="--i:4;background:#F2C14E"></div>
+            </div>
+            <div class="t-post" style="background:#C8754A;color:#fff"><em>Nuevo</em>latte de avena</div>
+            <div class="t-post" style="background:#F6E7D2;color:#3D2B1F"><em>2×1</em>los lunes</div>
+            <div class="t-post" style="background:#3D2B1F;color:#F2C14E"><em>Hola,</em>abrimos a las 7</div>
+            <div class="prompt"><span>Crea el kit de marca de mi cafetería: cálida y artesanal</span><b>Generar</b></div>
+          </div>
+        </div>
+        <div class="mq-txt">
+          <p class="mq-n">Kit de marca</p>
+          <h3>Tu marca completa en una tarde</h3>
+          <p>Colores, letras, logo y plantillas para tus posts, todo a partir de lo que vendes y a quién le vendes.</p>
+          <span class="sell">Véndela: kits de marca para negocios</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="more rv">
+      <div class="big">+15</div>
+      <div><h3>Y vienen más de 15 máquinas</h3><p>Cada curso trae la suya, y las vamos sumando.</p></div>
+      <div class="mlist" id="mlist"></div>
+    </div>
+    <div class="mq-cta rv"><button type="button" class="btn-pop big js-open"><span>¡Quiero mis máquinas!</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></span></button><p class="ill" style="margin:0">Los mockups son ilustrativos.</p></div>
+  </div>
+</section>
+</div>
+
+<!-- ===== 6 · Beneficios de la lista ===== -->
+<style>
+.ben-head{display:grid;gap:24px;align-items:end;margin-bottom:44px}
+.ben-head .tag-lima{margin-bottom:18px}
+.bens{display:grid;gap:16px}
+.ben{position:relative;background:#fff;border:1px solid var(--linea);border-radius:var(--r-lg);padding:30px 26px 30px;overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s}
+.ben:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.ben .n{position:absolute;right:22px;top:16px;font-size:64px;font-weight:600;letter-spacing:-.05em;color:var(--hielo);line-height:1}
+.ben .ico{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;margin-bottom:26px;position:relative}
+.ben .ico svg{width:26px;height:26px}
+.ben h3{margin-bottom:10px;position:relative}
+.ben p{color:var(--gris);position:relative}
+.ben.top{background:var(--azul);border-color:var(--azul);color:#fff}
+.ben.top .n{color:rgba(255,255,255,.14)}.ben.top p{color:rgba(255,255,255,.82)}
+.inc-row{margin-top:40px;display:grid;gap:22px;align-items:center;padding:26px;border-radius:var(--r-lg);background:var(--beige)}
+.inc-row b{font-weight:500;font-size:18px}
+.inc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.inc-chips span{background:#fff;border-radius:999px;padding:6px 13px;font-size:14px}
+@media(min-width:800px){.bens{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.bens{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:960px){.ben-head{grid-template-columns:minmax(0,1fr) auto}.inc-row{grid-template-columns:minmax(0,1fr) auto;padding:28px 32px}}
+</style>
+<section class="sec" id="beneficios">
+  <div class="wrap">
+    <div class="ben-head">
+      <div>
+        <span class="tag-lima rv">SOLO PARA LA LISTA</span>
+        <h2 class="rv" style="--d:.1s">Los beneficios de estar en la <span class="it">lista de espera</span>.</h2>
+      </div>
+      <button type="button" class="btn-pop js-open rv" style="--d:.2s"><span>¡Quiero estos beneficios!</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></span></button>
+    </div>
+    <div class="bens">
+      <article class="ben top rv"><span class="n">01</span><div class="ico" style="background:var(--lima);color:var(--tinta)"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6H33v12L19 32a2.8 2.8 0 01-4 0L8 25a2.8 2.8 0 010-4z"/><circle cx="27" cy="12" r="2"/></svg></div><h3>Tu precio de fundador</h3><p>Por confiar en nosotras desde el principio, entras con un precio especial de lanzamiento que es solo para quienes están en la lista.</p></article>
+      <article class="ben rv" style="--d:.08s"><span class="n">02</span><div class="ico" style="background:var(--hielo);color:var(--azul)"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7h8a2 2 0 012 2v22a2 2 0 01-2 2h-8"/><path d="M7 20h18M19 14l6 6-6 6"/></svg></div><h3>Te avisamos primero</h3><p>Cuando abramos las puertas, el enlace para entrar te llega primero a ti, antes de que lo anunciemos en redes.</p></article>
+      <article class="ben rv" style="--d:.16s"><span class="n">03</span><div class="ico" style="background:var(--lima);color:var(--tinta)"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="15" width="26" height="18" rx="3"/><path d="M5 11h30v4H5zM20 11v22M20 11c-3-5-9-5-9-1s9 1 9 1c3-5 9-5 9-1s-9 1-9 1"/></svg></div><h3>Recursos gratis mientras esperas</h3><p>Te mandamos al correo los primeros prompts y plantillas que vamos preparando, para que empieces desde ya.</p></article>
+      <article class="ben rv" style="--d:.24s"><span class="n">04</span><div class="ico" style="background:var(--hueso)"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20s6-10 16-10 16 10 16 10-6 10-16 10S4 20 4 20z"/><circle cx="20" cy="20" r="5"/></svg></div><h3>El detrás de cámaras</h3><p>Ves cómo armamos las máquinas y los cursos, con los días buenos y los no tan buenos.</p></article>
+    </div>
+    <div class="inc-row rv">
+      <div>
+        <b>Lo que vas a encontrar en Reinventados Lab</b>
+        <div class="inc-chips"><span>Clases de 2 a 5 minutos</span><span>Más de 15 máquinas</span><span>Clases semanales</span><span>Rutas de aprendizaje</span><span>Comunidad y acompañamiento</span><span>Pago único, sin mensualidades</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7 · Preguntas ===== -->
+<style>
+.faq{display:grid;gap:40px}
+.acc{border-bottom:1px solid var(--linea)}
+.q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:22px;text-align:left;padding:24px 0;border-top:1px solid var(--linea);font-size:clamp(18px,1.8vw,21px);letter-spacing:-.015em;font-weight:500;min-height:44px}
+.plus{width:40px;height:40px;border-radius:50%;background:var(--beige);position:relative;flex:none;transition:background .3s}
+.plus::before,.plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.6px;background:var(--tinta);transform:translate(-50%,-50%);transition:transform .4s var(--ease)}
+.plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.acc-item.open .plus{background:var(--hielo)}.acc-item.open .plus::after{transform:translate(-50%,-50%) rotate(0)}
+.a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}.a>div{overflow:hidden}
+.a p{color:var(--gris);padding:0 56px 26px 0;max-width:680px}
+.acc-item.open .a{grid-template-rows:1fr}
+@media(min-width:960px){.faq{grid-template-columns:4fr 7fr;gap:80px}}
+</style>
+<section class="sec" id="preguntas" style="padding-top:0">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow rv">Lo que nos preguntan</p>
+      <h2 class="rv" style="--d:.1s">Antes de <span class="it">apuntarte</span>.</h2>
+    </div>
+    <div class="acc rv" style="--d:.15s">
+      <div class="acc-item open"><button class="q" aria-expanded="true">No sé nada de tecnología, ¿es para mí?<span class="plus" aria-hidden="true"></span></button><div class="a"><div><p>Sí. Empiezas con lo que ya usas, cada clase dura de 2 a 5 minutos y las máquinas vienen armadas. Hay una curva de aprendizaje, y para eso estamos nosotras.</p></div></div></div>
+      <div class="acc-item"><button class="q" aria-expanded="false">¿Cómo es el acompañamiento?<span class="plus" aria-hidden="true"></span></button><div class="a"><div><p>Dentro de la comunidad preguntas, compartes tus avances y te respondemos nosotras. Cada semana sumamos una clase nueva, y sigues una ruta según el momento en que estás.</p></div></div></div>
+      <div class="acc-item"><button class="q" aria-expanded="false">¿Qué necesito para usar las máquinas?<span class="plus" aria-hidden="true"></span></button><div class="a"><div><p>Funcionan con tu propia cuenta de Claude. Te mostramos cómo configurarla en la primera clase.</p></div></div></div>
+      <div class="acc-item"><button class="q" aria-expanded="false">¿Apuntarme a la lista tiene costo?<span class="plus" aria-hidden="true"></span></button><div class="a"><div><p>No. Es gratis y no te compromete a nada. Cuando abramos, te escribimos primero a ti con el enlace para entrar.</p></div></div></div>
+      <div class="acc-item"><button class="q" aria-expanded="false">¿Dónde es y desde qué países puedo entrar?<span class="plus" aria-hidden="true"></span></button><div class="a"><div><p>Es en Skool, 100 % online, y está abierto a cualquier persona en el mundo.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Cierre ===== -->
+<style>
+.final{margin:0 12px;border-radius:var(--r-xl);color:#fff;text-align:center;padding:110px 22px;background:var(--azul)}
+.final .in{max-width:860px;margin:0 auto}
+.final .eyebrow{color:rgba(255,255,255,.72)}
+.final h2{font-size:clamp(36px,5.6vw,72px)}.final h2 .it{color:var(--lima)}
+.final p{color:rgba(255,255,255,.86);margin:22px auto 32px;max-width:540px;font-size:18px}
+@media(min-width:960px){.final{padding:150px 40px}}
+</style>
+<section id="cierre">
+  <div class="final">
+    <div class="in">
+      <p class="eyebrow rv">Lista de fundadores</p>
+      <h2 class="rv" style="--d:.1s">Nos reinventamos una vez. <span class="it">Ahora vamos contigo</span>.</h2>
+      <p class="rv" style="--d:.2s">Deja tu nombre y tu correo. Te avisamos primero cuando abramos y disfrutas de ser fundador, con tu precio especial.</p>
+      <div class="fcard end rv" id="registro" style="--d:.3s">
+        
+        <div class="wl" id="wl-final">
+          <form class="wl-form" novalidate>
+            <label class="field"><span>Tu nombre</span><input name="FIRSTNAME" autocomplete="given-name" required placeholder="¿Cómo te llamas?"></label>
+            <label class="field"><span>Tu correo</span><input name="EMAIL" type="email" autocomplete="email" inputmode="email" required placeholder="tucorreo@ejemplo.com"></label>
+            <div class="hp" aria-hidden="true"><input name="email_address_check" tabindex="-1" autocomplete="off"></div>
+            <button type="submit" class="btn-pop big"><span>¡Sí, quiero ser fundador!</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></span></button>
+            <p class="f-err" role="alert"></p>
+            <p class="f-foot">Gratis. Solo te escribimos sobre Reinventados Lab y te das de baja cuando quieras.</p>
+            <p class="f-demo">Vista previa: el formulario aún no está conectado, aquí no se guardan registros.</p>
+          </form>
+          <div class="ok" aria-live="polite">
+            <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+            <h3 class="ok-t">¡Listo! Ya eres fundador.</h3>
+            <p class="ok-msg">Ya estás en la lista de fundadores. Cuando abramos, te escribimos primero a ti.</p>
+            <p style="margin:0">Mientras tanto, acompáñanos en <a class="ig" href="https://www.instagram.com/kolibriesr/" target="_blank" rel="noopener">@kolibriesr</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== Popup ===== -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="m-back" data-close></div>
+  <div class="m-card">
+    <button type="button" class="m-x" data-close aria-label="Cerrar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+    <span class="tag-lima">LISTA DE FUNDADORES</span>
+    <h3 id="m-title">Únete a los fundadores de <span class="it">Reinventados Lab</span></h3>
+    <p class="m-sub">Te avisamos primero cuando abramos y entras con tu precio de fundador.</p>
+    <div class="wl" id="wl-modal">
+          <form class="wl-form" novalidate>
+            <label class="field"><span>Tu nombre</span><input name="FIRSTNAME" autocomplete="given-name" required placeholder="¿Cómo te llamas?"></label>
+            <label class="field"><span>Tu correo</span><input name="EMAIL" type="email" autocomplete="email" inputmode="email" required placeholder="tucorreo@ejemplo.com"></label>
+            <div class="hp" aria-hidden="true"><input name="email_address_check" tabindex="-1" autocomplete="off"></div>
+            <button type="submit" class="btn-pop big"><span>¡Sí, quiero ser fundador!</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></span></button>
+            <p class="f-err" role="alert"></p>
+            <p class="f-foot">Gratis. Solo te escribimos sobre Reinventados Lab y te das de baja cuando quieras.</p>
+            <p class="f-demo">Vista previa: el formulario aún no está conectado, aquí no se guardan registros.</p>
+          </form>
+          <div class="ok" aria-live="polite">
+            <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+            <h3 class="ok-t">¡Listo! Ya eres fundador.</h3>
+            <p class="ok-msg">Ya estás en la lista de fundadores. Cuando abramos, te escribimos primero a ti.</p>
+            <p style="margin:0">Mientras tanto, acompáñanos en <a class="ig" href="https://www.instagram.com/kolibriesr/" target="_blank" rel="noopener">@kolibriesr</a>.</p>
+          </div>
+        </div>
+  </div>
+</div>
+
+<!-- ===== Pie ===== -->
+<style>
+footer{padding:64px 0 30px}
+.f-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:28px}
+.f-row p{color:var(--gris);max-width:340px;margin-top:14px}
+.f-links a{display:block;margin-bottom:8px}.f-links a:hover{color:var(--azul)}
+.f-bottom{margin-top:48px;padding-top:24px;border-top:1px solid var(--linea);font-size:14px;color:var(--gris)}
+footer .logo{color:var(--tinta)}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="f-row">
+      <div>
+        <a href="#inicio" class="logo"><img class="logo-img" src="fotos/logo.png" alt="Kolibries" onload="this.parentNode.classList.add('has-logo')"><span class="logo-mark" aria-hidden="true"></span><span class="logo-txt">Kolibries</span></a>
+        <p>Te ayudamos a reinventarte en la era de la IA. Soluciones digitales para emprendedores.</p>
+      </div>
+      <div class="f-links">
+        <a href="https://www.instagram.com/kolibriesr/" target="_blank" rel="noopener">Instagram · @kolibriesr</a>
+        <a href="https://www.tiktok.com/@kolibriesr" target="_blank" rel="noopener">TikTok · @kolibriesr</a>
+        <a href="mailto:hola@kolibries.com">hola@kolibries.com</a>
+      </div>
+    </div>
+    <div class="f-bottom">© 2026 Kolibries. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<div class="fab" id="fab" aria-hidden="true"><button type="button" class="btn-pop js-open" tabindex="-1"><span>Unirme como fundador</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></span></button></div>
+
+<script>
+{
+// ▼ CONFIGURACIÓN (ver LEEME.md)
+// URL de la app web de Google Apps Script (termina en /exec). Cada registro se guarda como una fila en la hoja de Google.
+// Si está vacía, la página funciona en modo vista previa y no guarda nada.
+const SHEETS_URL = "";
+// true si el script manda el correo de bienvenida con Resend (cambia el mensaje de éxito)
+const CORREO_BIENVENIDA = true;
+
+// Origen de la visita (Instagram, TikTok, etc.) desde los parámetros utm del enlace
+const qs = new URLSearchParams(location.search);
+const UTM = { utm_source: qs.get('utm_source') || '', utm_medium: qs.get('utm_medium') || '', utm_campaign: qs.get('utm_campaign') || '' };
+
+// Máquinas del resto de los cursos (nombres cortos para la lista)
+const OTRAS = ['Páginas web', 'Landings', 'Embudos', 'WhatsApp', 'Correos', 'Textos', 'Infoproductos', 'Plantillas', 'Herramientas con Claude', 'Finanzas', 'Enfoque', 'Referidos'];
+document.getElementById('mlist').innerHTML = OTRAS.map(n => `<span>${n}</span>`).join('') + '<span>+ las que vienen</span>';
+
+if (!SHEETS_URL) document.body.classList.add('demo');
+
+
+// Botón flotante: aparece al pasar el inicio y se esconde en el cierre y el pie
+const fab = document.getElementById('fab');
+const fabBtn = fab.querySelector('button');
+const vis = { inicio: true, cierre: false, pie: false };
+const updFab = () => { const on = !vis.inicio && !vis.cierre && !vis.pie; fab.classList.toggle('show', on); fab.setAttribute('aria-hidden', !on); fabBtn.tabIndex = on ? 0 : -1; };
+if ('IntersectionObserver' in window) {
+  const fo = new IntersectionObserver(es => { es.forEach(e => { vis[e.target.dataset.fab] = e.isIntersecting; }); updFab(); }, { threshold: 0.05 });
+  [['inicio', document.getElementById('inicio')], ['cierre', document.getElementById('cierre')], ['pie', document.querySelector('footer')]].forEach(([k, el]) => { if (el) { el.dataset.fab = k; fo.observe(el); } });
+}
+
+// Popup
+const modal = document.getElementById('modal');
+let lastFocus = null;
+const openModal = () => {
+  lastFocus = document.activeElement;
+  modal.hidden = false; document.body.classList.add('lock');
+  const n = modal.querySelector('input[name=FIRSTNAME]'); if (n && !modal.querySelector('.wl').classList.contains('done')) setTimeout(() => n.focus(), 60);
+};
+const closeModal = () => { modal.hidden = true; document.body.classList.remove('lock'); if (lastFocus) lastFocus.focus(); };
+document.querySelectorAll('.js-open').forEach(b => b.addEventListener('click', openModal));
+modal.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', closeModal));
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
+
+
+
+const rvs = document.querySelectorAll('.rv');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+  rvs.forEach(el => io.observe(el));
+} else rvs.forEach(el => el.classList.add('in'));
+
+// Palabras que se encienden al bajar
+const light = document.getElementById('light');
+const split = node => Array.from(node.childNodes).forEach(n => {
+  if (n.nodeType === 3) {
+    const frag = document.createDocumentFragment();
+    n.textContent.split(/(\s+)/).forEach(p => {
+      if (!p) return;
+      if (/^\s+$/.test(p)) frag.appendChild(document.createTextNode(p));
+      else { const s = document.createElement('span'); s.className = 'w'; s.textContent = p; frag.appendChild(s); }
+    });
+    n.parentNode.replaceChild(frag, n);
+  } else if (n.nodeType === 1) split(n);
+});
+split(light);
+const words = light.querySelectorAll('.w');
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const lightUp = () => {
+  const r = light.getBoundingClientRect(), vh = window.innerHeight;
+  const p = reduce ? 1 : Math.min(1, Math.max(0, (vh * .85 - r.top) / (r.height + vh * .3)));
+  const n = Math.round(p * words.length);
+  words.forEach((w, i) => w.classList.toggle('on', i < n));
+};
+lightUp(); window.addEventListener('scroll', lightUp, { passive: true }); window.addEventListener('resize', lightUp);
+
+document.querySelectorAll('.acc-item .q').forEach(q => q.addEventListener('click', () => {
+  const item = q.parentNode, open = !item.classList.contains('open');
+  document.querySelectorAll('.acc-item').forEach(it => { it.classList.remove('open'); it.querySelector('.q').setAttribute('aria-expanded', 'false'); });
+  if (open) { item.classList.add('open'); q.setAttribute('aria-expanded', 'true'); }
+}));
+
+// Formularios (popup y final)
+document.querySelectorAll('.wl').forEach(wl => {
+  const form = wl.querySelector('form'), err = wl.querySelector('.f-err'), btn = form.querySelector('button[type=submit]');
+  const exito = nombre => {
+    wl.querySelector('.ok-t').textContent = nombre ? '¡Listo, ' + nombre + '! Ya eres fundador.' : '¡Listo! Ya eres fundador.';
+    if (CORREO_BIENVENIDA && SHEETS_URL) wl.querySelector('.ok-msg').textContent = 'Revisa tu correo: te acabamos de mandar la bienvenida. Cuando abramos, te escribimos primero a ti.';
+    wl.classList.add('done');
+  };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    err.textContent = '';
+    const nombre = form.FIRSTNAME.value.trim();
+    const correo = form.EMAIL.value.trim();
+    const correoOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(correo);
+    form.FIRSTNAME.setAttribute('aria-invalid', !nombre);
+    form.EMAIL.setAttribute('aria-invalid', !correoOk);
+    if (!nombre) { err.textContent = 'Escribe tu nombre para saber cómo llamarte.'; form.FIRSTNAME.focus(); return; }
+    if (!correoOk) { err.textContent = 'Revisa tu correo: parece que le falta algo.'; form.EMAIL.focus(); return; }
+    if (form.email_address_check.value) return; // trampa para bots
+    if (!SHEETS_URL) { exito(nombre); return; }
+    btn.disabled = true;
+    try {
+      const fuente = wl.id === 'wl-modal' ? 'popup' : 'formulario final';
+      const datos = new URLSearchParams({ nombre, correo, fuente, pagina: location.href.split('?')[0], ...UTM });
+      await fetch(SHEETS_URL, { method: 'POST', mode: 'no-cors', body: datos });
+      exito(nombre);
+    } catch (x) {
+      err.textContent = 'No pudimos guardar tu registro. Revisa tu conexión e inténtalo otra vez.';
+      btn.disabled = false;
+    }
+  });
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+# Despliegue al VPS de Kolibries en cada push a main (guía: LEEME.md › Despliegue).
+# 1. verify: tipos (svelte-check) y build. Si falla, no se despliega.
+# 2. deploy: entra por SSH como `sensei` y corre deploy/vps/deploy.sh en el servidor, que hace
+#    git pull, construye con Docker, arranca, comprueba y vuelve solo a lo anterior si falla.
+# A mano (Actions → Deploy → Run workflow): redesplegar o volver al despliegue anterior.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Qué hacer
+        type: choice
+        options: [deploy, rollback]
+        default: deploy
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  VPS_HOST: 89.117.150.199
+
+jobs:
+  verify:
+    if: github.event_name == 'push' || inputs.mode == 'deploy'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: pnpm build
+
+  deploy:
+    needs: verify
+    if: always() && (needs.verify.result == 'success' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'rollback'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: production
+    steps:
+      - name: Clave SSH y huella del VPS
+        env:
+          SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          # Huella pública del VPS (no es secreta), la misma que usa sensei-studio.
+          KNOWN_HOSTS: 89.117.150.199 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFkLd9/LWa6M9NcfqCbw8NP1JBkMN5rtkEdhn+EXOVHX
+        run: |
+          install -m 700 -d ~/.ssh
+          [ -n "$SSH_KEY" ] || { echo "::error::Falta el secret VPS_SSH_KEY (environment production)"; exit 1; }
+          printf '%s\n' "$SSH_KEY" | tr -d '\r' > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" | tr -d '\r' > ~/.ssh/known_hosts
+
+      - name: Desplegar en el VPS
+        env:
+          MODE: ${{ inputs.mode == 'rollback' && '--rollback' || '' }}
+        run: |
+          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 \
+            "sensei@$VPS_HOST" "cd ~/proyectos/kolibries && bash deploy/vps/deploy.sh $MODE"
+
+      - name: Comprobar el sitio público
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -m 15 https://kolibries.bysensei.com/ || true)
+          echo "https://kolibries.bysensei.com/ → HTTP $code"
+          [ "$code" = 200 ] || echo "::warning::El VPS desplegó bien, pero el sitio público no da 200 (¿DNS o HTTPS pendientes?)"
+
+      - name: Limpieza
+        if: always()
+        run: rm -f ~/.ssh/deploy_key

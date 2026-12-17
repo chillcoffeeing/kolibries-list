@@ -1,0 +1,29 @@
+# Lista de fundadores en el VPS de Kolibries (inquilino `sensei`, proyecto `kolibries`).
+# Publica solo en 127.0.0.1:${PUERTO}: el nginx del VPS es la única puerta (y pone HTTPS).
+# Uso: bash deploy/vps/deploy.sh (lee deploy/vps/.env; ver LEEME.md › Despliegue).
+name: sensei-kolibries
+
+services:
+  app:
+    build:
+      context: ../..
+      dockerfile: deploy/vps/Dockerfile
+      target: app
+    image: sensei-kolibries-app:latest
+    ports:
+      - "127.0.0.1:${PUERTO:?falta PUERTO en deploy/vps/.env}:3000"
+    environment:
+      # adapter-node: origen público (CSRF de los formularios y enlaces del correo) e IP real
+      # del visitante (la pone el nginx del VPS) para el freno por IP del formulario.
+      ORIGIN: ${ORIGIN:-https://kolibries.bysensei.com}
+      ADDRESS_HEADER: X-Real-IP
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      RESEND_FROM: ${RESEND_FROM:-}
+      RESEND_REPLY_TO: ${RESEND_REPLY_TO:-}
+    read_only: true
+    restart: unless-stopped
+    mem_limit: 192m
+    cpus: 0.5
+    logging:
+      driver: json-file
+      options: { max-size: 10m, max-file: "3" }
