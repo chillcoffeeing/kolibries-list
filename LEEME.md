@@ -130,7 +130,7 @@ workflow (deploy o rollback).
       con su fuente.
 - [ ] La bienvenida llega a la bandeja de entrada (Gmail y Outlook, y no a spam), con el logo y el
       patrón visibles.
-- [ ] Responder el correo de prueba: la respuesta llega a hola@kolibries.com.
+- [ ] Responder el correo de prueba: la respuesta llega a hola@bysensei.com.
 - [ ] Probar el mismo correo dos veces: no se duplica ni llega otra bienvenida.
 - [ ] Probar en el celular: botón flotante, popup y formulario del cierre.
 - [ ] Revisar los textos con las socias (sobre todo la promesa del precio de fundador).

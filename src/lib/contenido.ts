@@ -3,7 +3,7 @@ import type { NombreIcono } from '#lib/components/ui/Icono.svelte';
 
 export const INSTAGRAM = { usuario: '@kolibriesr', url: 'https://www.instagram.com/kolibriesr/' };
 export const TIKTOK = { usuario: '@kolibriesr', url: 'https://www.tiktok.com/@kolibriesr' };
-export const CORREO_CONTACTO = 'hola@kolibries.com';
+export const CORREO_CONTACTO = 'hola@bysensei.com';
 
 /** 2 · Para quién es: [frase en tinta, continuación en gris] */
 export const DOLORES: [string, string][] = [

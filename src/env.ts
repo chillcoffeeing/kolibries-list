@@ -16,11 +16,11 @@ export const variables = defineEnvVars({
 		schema: opcional((v) => (v.startsWith('re_') ? null : 'debe empezar con re_'))
 	},
 	RESEND_FROM: {
-		description: 'Remitente con dominio verificado en Resend, p. ej. "Kolibries <hola@kolibries.com>".',
+		description: 'Remitente con dominio verificado en Resend, p. ej. "Kolibries <hola@mail.bysensei.com>".',
 		schema: opcional((v) => (/@[^\s@>]+\.[^\s@>]+>?$/.test(v) ? null : 'no parece un correo'))
 	},
 	RESEND_REPLY_TO: {
-		description: 'Buzón que recibe las respuestas a la bienvenida, p. ej. hola@kolibries.com.',
+		description: 'Buzón que recibe las respuestas a la bienvenida, p. ej. hola@bysensei.com.',
 		schema: opcional((v) => (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? null : 'no parece un correo'))
 	}
 });
